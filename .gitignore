@@ -7,8 +7,8 @@ venv/
 
 # Dataset
 data/
-dataset/
-dataset_crop/
+# dataset/
+# dataset_crop/
 
 # YOLO Outputs
 # runs/
