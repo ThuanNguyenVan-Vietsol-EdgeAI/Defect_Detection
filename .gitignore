@@ -6,14 +6,15 @@ __pycache__/
 venv/
 
 # Dataset
+data/
 dataset/
 dataset_crop/
 
 # YOLO Outputs
-runs/
+# runs/
 
 # Jupyter
-.ipynb_checkpoints/
+# .ipynb_checkpoints/
 
 # VSCode
 .vscode/
